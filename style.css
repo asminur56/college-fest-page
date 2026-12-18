@@ -1,0 +1,63 @@
+
+/* Body element selector */
+body {
+    background-color: #fff8e7;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+/* Group selector for h1 and h2 */
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 1px;
+}
+
+/* h1 element selector */
+h1 {
+    background-color: rgb(35, 35, 90);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* h2 element selector */
+h2 {
+    color: purple;
+    border-bottom: 2px solid orange;
+    padding-bottom: 8px;
+}
+
+/* Paragraph element selector */
+p {
+    color: #333333;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Class selector */
+.highlight {
+    background-color: #ffe0b2;
+    padding: 12px;
+    border-left: 5px solid orange;
+}
+
+/* ID selector */
+#contact {
+    background-color: lightcyan;
+    padding: 20px;
+    border: 2px solid teal;
+}
+
+/* Footer selector */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Descendant selector */
+footer p {
+    color: white;
+    font-weight: bold;
+}
