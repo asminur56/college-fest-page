@@ -1,9 +1,38 @@
 
-/* Body styling */
+/* Body */
 body {
     background-color: #fff8e7;
     font-family: Arial, Helvetica, sans-serif;
     margin: 20px;
+}
+
+/* Header using Flexbox */
+header {
+    background-color: rgb(35, 35, 90);
+    color: white;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Header heading */
+h1 {
+    color: white;
+    margin: 0;
+}
+
+/* Navigation using Flexbox */
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 /* Group selector */
@@ -12,35 +41,28 @@ h1, h2 {
     letter-spacing: 1px;
 }
 
-/* Heading styling */
-h1 {
-    background-color: rgb(35, 35, 90);
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
+/* Headings */
 h2 {
     color: purple;
     border-bottom: 2px solid orange;
     padding-bottom: 8px;
 }
 
-/* Paragraph styling */
+/* Paragraphs */
 p {
     color: #333333;
     font-size: 17px;
     line-height: 1.6;
 }
 
-/* Highlight class */
+/* Highlight paragraphs */
 .highlight {
     background-color: #ffe0b2;
     padding: 12px;
     border-left: 5px solid orange;
 }
 
-/* Contact ID */
+/* Contact section */
 #contact {
     background-color: lightcyan;
     padding: 20px;
@@ -55,36 +77,36 @@ footer {
     padding: 15px;
 }
 
-/* Footer descendant selector */
 footer p {
     color: white;
     font-weight: bold;
 }
 
-/* Main section */
+/* Main */
 main {
     min-height: 1500px;
 }
 
-/* Pass cards */
+/* Passes Flexbox wrapper */
+.passes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* Individual pass cards */
 .pass {
-    display: inline-block;
     width: 220px;
     box-sizing: border-box;
     padding: 16px;
     border: 2px solid purple;
     margin: 12px;
     background-color: #ffe0b2;
-    vertical-align: top;
     position: relative;
 }
 
-/* Pass card headings */
-.pass h3 {
-    color: purple;
-}
-
-/* Full Pass Popular badge */
+/* Popular badge */
 .badge {
     position: absolute;
     top: 5px;
@@ -94,6 +116,68 @@ main {
     padding: 5px 8px;
     font-size: 12px;
     border-radius: 5px;
+}
+
+/* Day 1 Schedule Flexbox */
+.schedule {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Schedule slots */
+.slot {
+    flex: 1;
+    background-color: #ffe0b2;
+    border: 2px solid purple;
+    padding: 15px;
+}
+
+/* First slot takes twice the space */
+.first-slot {
+    flex: 2;
+}
+
+/* Event Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+/* Gallery tiles */
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Five-colour palette */
+.tile1, .tile6 {
+    background-color: #fff8e7;
+    color: navy;
+}
+
+.tile2, .tile7 {
+    background-color: rgb(35, 35, 90);
+}
+
+.tile3, .tile8 {
+    background-color: purple;
+}
+
+.tile4 {
+    background-color: orange;
+}
+
+.tile5 {
+    background-color: lightcyan;
+    color: navy;
 }
 
 /* Fixed Register button */

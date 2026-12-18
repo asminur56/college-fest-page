@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Vibrant Vibes College Fest 2027</title>
+    <title>Vibrant Vibes College Fest 2026</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,12 +14,22 @@
 <body>
 
     <header>
-        <h1>Vibrant Vibes College Fest 2027</h1>
+        <h1>Vibrant Vibes College Fest 2026</h1>
+
+        <nav>
+            <a href="#events">Events</a>
+            <a href="#guests">Guests</a>
+            <a href="#passes">Passes</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
 
     <main>
 
-        <article>
+        <!-- Events -->
+        <article id="events">
             <h2>Events</h2>
 
             <p class="highlight">
@@ -31,7 +41,8 @@
             </p>
         </article>
 
-        <article>
+        <!-- Guests -->
+        <article id="guests">
             <h2>Guests</h2>
 
             <p class="highlight">
@@ -43,6 +54,7 @@
             </p>
         </article>
 
+        <!-- Contact -->
         <article id="contact">
             <h2>Contact</h2>
 
@@ -54,28 +66,79 @@
             </p>
         </article>
 
+        <!-- Pass Cards -->
         <article>
-            <h2>Choose Your Fest Pass</h2>
+            <h2 id="passes">Choose Your Fest Pass</h2>
 
-            <section class="pass">
-                <h3>Day Pass</h3>
-                <p>Price: ₹299</p>
-                <p>Perk: Access to all daytime events.</p>
+            <section class="passes">
+
+                <section class="pass">
+                    <h3>Day Pass</h3>
+                    <p>Price: ₹299</p>
+                    <p>Perk: Access to daytime events.</p>
+                </section>
+
+                <section class="pass popular">
+                    <span class="badge">Popular</span>
+                    <h3>Full Pass</h3>
+                    <p>Price: ₹599</p>
+                    <p>Perk: Access to all events and concerts.</p>
+                </section>
+
+                <section class="pass">
+                    <h3>VIP Pass</h3>
+                    <p>Price: ₹999</p>
+                    <p>Perk: VIP seating and backstage access.</p>
+                </section>
+
             </section>
+        </article>
 
-            <section class="pass popular">
-                <span class="badge">Popular</span>
-                <h3>Full Pass</h3>
-                <p>Price: ₹599</p>
-                <p>Perk: Access to all events and concerts.</p>
+        <!-- Day 1 Schedule -->
+        <article id="schedule">
+            <h2>Day 1 Schedule</h2>
+
+            <section class="schedule">
+
+                <section class="slot first-slot">
+                    <h3>10:00 AM</h3>
+                    <p>Inauguration Ceremony and Welcome Speech</p>
+                </section>
+
+                <section class="slot">
+                    <h3>11:30 AM</h3>
+                    <p>Dance Competition</p>
+                </section>
+
+                <section class="slot">
+                    <h3>1:00 PM</h3>
+                    <p>Music</p>
+                </section>
+
+                <section class="slot">
+                    <h3>3:00 PM</h3>
+                    <p>Prize Distribution and Closing</p>
+                </section>
+
             </section>
+        </article>
 
-            <section class="pass">
-                <h3>VIP Pass</h3>
-                <p>Price: ₹999</p>
-                <p>Perk: VIP seating and backstage access.</p>
+        <!-- Event Gallery -->
+        <article id="gallery">
+            <h2>Event Gallery</h2>
+
+            <section class="gallery">
+
+                <section class="tile tile1">1</section>
+                <section class="tile tile2">2</section>
+                <section class="tile tile3">3</section>
+                <section class="tile tile4">4</section>
+                <section class="tile tile5">5</section>
+                <section class="tile tile6">6</section>
+                <section class="tile tile7">7</section>
+                <section class="tile tile8">8</section>
+
             </section>
-
         </article>
 
     </main>
@@ -87,5 +150,4 @@
     <a href="#contact" class="register-btn">Register</a>
 
 </body>
-
 </html>
